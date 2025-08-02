@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>C&Q Finanças & Soluções | Início</title>
+  <meta name="description" content="Especialistas em intermediação de crédito para particulares e empresas - C&Q Finanças & Soluções" />
+  <style>
+    :root {
+      --teal: #2ed7b4;
+      --teal-dark: #009e81;
+      --teal-light: #e9f9f6;
+      --gray-light: #f5f7fa;
+      --gray: #e0e4ea;
+      --black: #222;
+      --white: #fff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: var(--black);
+      background: var(--gray-light);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--teal);
+      color: var(--white);
+      padding: 16px 0;
+      border-bottom: 4px solid var(--teal-dark);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .logo {
+      height: 60px;
+      width: auto;
+      max-width: 100%;
+      display: block;
+    }
+
+    nav {
+      background: var(--white);
+      box-shadow: 0 2px 8px rgba(46, 215, 180, 0.07);
+      text-align: center;
+      padding: 12px 0;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    nav a {
+      color: var(--teal-dark);
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 600;
+      padding: 8px 0;
+      display: inline-block;
+      transition: color 0.3s, border-bottom 0.3s;
+      border-bottom: 2px solid transparent;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      color: var(--black);
+      border-bottom: 2px solid var(--teal-dark);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: var(--white);
+      padding: 36px 32px;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(46, 215, 180, 0.1);
+    }
+
+    h1, h2, h3 {
+      color: var(--teal-dark);
+      font-weight: 700;
+      margin-top: 0;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #444;
+      max-width: 720px;
+      margin: 0 auto 24px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .testemunhos {
+      background: var(--gray-light);
+      border-left: 5px solid var(--teal-dark);
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 36px;
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .testemunhos blockquote {
+      margin: 0 0 16px;
+      font-style: italic;
+      color: #555;
+    }
+
+    .testemunhos blockquote span {
+      display: block;
+      margin-top: 6px;
+      font-weight: 600;
+      color: var(--teal-dark);
+      font-style: normal;
+      text-align: right;
+    }
+
+    .cta {
+      background: var(--teal-dark);
+      color: var(--white);
+      padding: 32px 24px;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 40px;
+      box-shadow: 0 6px 16px rgba(0, 158, 129, 0.35);
+    }
+
+    .cta h3 {
+      margin-bottom: 12px;
+      font-size: 1.8rem;
+    }
+
+    .cta p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--white);
+      color: var(--teal-dark);
+      padding: 14px 34px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: background 0.3s, color 0.3s;
+      box-shadow: 0 3px 8px rgba(46, 215, 180, 0.4);
+    }
+
+    .cta-btn:hover,
+    .cta-btn:focus {
+      background: var(--teal);
+      color: var(--white);
+      box-shadow: 0 6px 20px rgba(46, 215, 180, 0.7);
+    }
+
+    footer {
+      background: var(--teal-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 36px 24px;
+      font-size: 1rem;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin-top: 40px;
+    }
+
+    nav.footer-nav {
+      background: transparent !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    nav.footer-nav a {
+      color: #d4f1ec !important;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+      margin: 6px 0;
+      transition: text-decoration 0.3s;
+    }
+
+    nav.footer-nav a:hover,
+    nav.footer-nav a:focus {
+      text-decoration: underline;
+    }
+
+    .footer-note {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #d4f1ec;
+      max-width: 1100px;
+      text-align: left;
+      margin: 0 auto;
+    }
+
+    .footer-note p {
+      margin-top: 18px;
+    }
+
+    @media (max-width: 700px) {
+      nav a {
+        margin: 0 12px;
+        font-size: 0.95rem;
+      }
+      .container {
+        padding: 20px 16px;
+        margin: 24px 12px;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+      .testemunhos, .cta {
+        max-width: 100%;
+        margin: 0 12px 36px;
+      }
+      nav.footer-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+      .footer-note {
+        text-align: center;
+        padding: 0 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo-transparente2.png" alt="C&Q Finanças & Soluções" class="logo" />
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="quem-somos.html">Quem somos?</a>
+    <a href="servicos.html">Serviços</a>
+    <a href="parceiros.html">Parceiros</a>
+    <a href="informacao.html">Informação Legal</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <main class="container" role="main">
+    <h1>Bem-vindo à C&Q Finanças & Soluções</h1>
+    <p>Somos especialistas em intermediação de crédito, ajudando particulares e empresas a encontrar as melhores soluções financeiras do mercado, com transparência, responsabilidade e acompanhamento personalizado.</p>
+
+    <section class="testemunhos" aria-label="Testemunhos de clientes">
+      <h3>O que dizem os nossos clientes</h3>
+      <blockquote>
+        "Excelente acompanhamento e rapidez no processo! Recomendo a 100%." 
+        <span>- João M., Elvas</span>
+      </blockquote>
+      <blockquote>
+        "Conseguiram uma solução melhor do que o meu banco habitual. Muito obrigado!" 
+        <span>- Maria S., Portalegre</span>
+      </blockquote>
+    </section>
+
+    <section class="cta" aria-label="Chamada para ação">
+      <h3>Precisa de ajuda com crédito?</h3>
+      <p>Fale connosco para uma análise gratuita e sem compromisso.</p>
+      <a href="contacto.html" class="cta-btn">Pedir contacto</a>
+    </section>
+
+    <p style="text-align: center;">
+      <a href="informacao.html" style="color: var(--teal-dark); text-decoration: underline;">Informação legal ao consumidor</a>
+    </p>
+  </main>
+
+  <footer>
+    <nav class="footer-nav" aria-label="Navegação do rodapé">
+      <a href="termos.html">Termos & Condições</a>
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="cookies.html">Política de Cookies</a>
+      <a href="https://www.livroreclamacoes.pt/inicio" target="_blank" rel="noopener noreferrer">Livro de Reclamações Online</a>
+    </nav>
+
+    <div class="footer-note" aria-label="Informação legal e direitos reservados">
+      &copy; 2025 C&Q Finanças & Soluções. Todos os direitos reservados.
+    </div>
+
+    <div class="footer-note">
+      <p><strong>Informação legal:</strong></p>
+      C&amp;Q Finanças &amp; Soluções, Lda, com sede na Rua Dom Augusto Eduardo Nunes, Nº 51, 7350-128 Elvas, encontra-se registado como intermediário de crédito junto do Banco de Portugal sob o n.º <strong>[INSERIR NÚMERO]</strong>, categoria: intermediário de crédito vinculado sem exclusividade, <strong>com contratos com as entidades mutuantes</strong>. O registo pode ser confirmado em <a href="https://clientebancario.bportugal.pt" target="_blank" rel="noopener noreferrer" style="color:#d4f1ec; text-decoration: underline;">clientebancario.bportugal.pt</a>.
+
+      <br /><br /><strong>Serviços autorizados:</strong> apresentação ou proposta de contratos de crédito a consumidores, assistência a consumidores mediante a realização de atos preparatórios ou de outros trabalhos de gestão pré-contratual relativamente a contratos de crédito que não tenham sido por si apresentados ou propostos.
+
+      <br /><br />Atividade sujeita à supervisão do Banco de Portugal.
+
+      <br /><br /><strong>Seguro de responsabilidade civil:</strong> duas apólices em vigor junto da Zurich Insurance Europe AG, Sucursal em Portugal — uma relativa a crédito hipotecário e outra para crédito a consumidores — n.º <strong>010032971</strong> e <strong>010032972</strong>, válidas até <strong>12/06/2026</strong>.
+
+      <br /><br /><span style="color:#b71c1c;"><strong>Aviso:</strong> É proibido ao intermediário de crédito receber ou entregar quaisquer valores relacionados com a formação, execução ou cumprimento dos contratos, exceto remuneração pelos seus serviços.</span>
+    </div>
+  </footer>
+</body>
+</html>
